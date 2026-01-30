@@ -22,6 +22,13 @@ glioblastoma multiforme",
 Journal of Healthcare Informatics Research 8, 1–18 (March 2024).
 <10.1007/s41666-023-00138-1>.
 }
+\seealso{
+Useful links:
+\itemize{
+  \item \url{https://github.com/Samumar4321/glioblastomaEHRsData}
+}
+
+}
 \author{
 \strong{Maintainer}: Samuele Marelli \email{samu2003.marelli@gmail.com}
 

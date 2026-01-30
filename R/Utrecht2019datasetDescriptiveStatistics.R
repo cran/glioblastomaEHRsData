@@ -55,9 +55,12 @@
 #'
 #' @importFrom summarytools descr freq
 #' @export
-Utrecht2019datasetDescriptiveStatistics <- function(show = "all"){
+Utrecht2019datasetDescriptiveStatistics <-
+  function(show = "all"){
   # Identify variable types
-  cont_vars <- vapply(utrecht2019dataset, is.numeric, FUN.VALUE = logical(1))
+  cont_vars <- vapply(utrecht2019dataset,
+                      is.numeric,
+                      FUN.VALUE = logical(1))
   cat_vars  <- vapply(utrecht2019dataset,
                       function(x) is.factor(x) || is.character(x),
                       FUN.VALUE = logical(1))
@@ -67,18 +70,21 @@ Utrecht2019datasetDescriptiveStatistics <- function(show = "all"){
   cat_stats  <- NULL
 
   if (any(cont_vars)) {
-    cont_stats <- summarytools::descr(utrecht2019dataset[, cont_vars, drop = FALSE])
+    cont_stats <-
+      summarytools::descr(utrecht2019dataset[, cont_vars, drop = FALSE])
   }
 
   if (any(cat_vars)) {
-    cat_stats <- summarytools::freq(utrecht2019dataset[, cat_vars, drop = FALSE])
+    cat_stats <-
+      summarytools::freq(utrecht2019dataset[, cat_vars, drop = FALSE])
   }
 
   # Return based on "show"
   result <- switch(show,
                    "continuous" = cont_stats,
                    "categorical" = cat_stats,
-                   "all" = list('continuous' = cont_stats, 'categorical' = cat_stats),
+                   "all" = list('continuous' = cont_stats,
+                                'categorical' = cat_stats),
                    warning("Invalid 'show' value, use one of 'all', 'categorical' or 'continuous'."))
 
   return(result)

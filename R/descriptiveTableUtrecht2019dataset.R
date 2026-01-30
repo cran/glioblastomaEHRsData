@@ -39,7 +39,8 @@
 #'
 #' @importFrom table1 table1
 #' @export
-descriptiveTableUtrecht2019dataset <- function(savePath = NULL){
+descriptiveTableUtrecht2019dataset <-
+  function(savePath = NULL){
   t1 <- table1(~ age_years +
                 post_surgery_therapy_none0_monotherapy1_RTandTMZ2 +
                 OS_months +

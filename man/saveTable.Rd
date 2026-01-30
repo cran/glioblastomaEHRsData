@@ -17,7 +17,7 @@ The format must be: 'filepath/filename.extension' where:
 \itemize{
 \item filepath is the directory (must already exist), default to the working directory;
 \item filename is the name of the file, default to default_filename;
-\item extension must be one of 'png', 'pdf' or 'html, must exists unless using the default file name.
+\item extension must be one of 'png', 'pdf' or 'html', must exists unless using the default file name.
 }}
 }
 \value{
